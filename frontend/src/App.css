@@ -1,0 +1,29 @@
+
+/* HelpDesk application-specific styles */
+
+/* Keep dashboard sections within the available width */
+.page-content > * {
+  max-width: 100%;
+}
+
+/* Prevent long tables from breaking the layout */
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}
+
+/* Smooth page transitions */
+.main-content {
+  transition: margin 0.25s ease;
+}
+
+/* Consistent card appearance */
+.card {
+  border-radius: 12px;
+}
+
+/* Consistent headings */
+.page-content h4,
+.page-content h5 {
+  color: var(--stern-navy);
+}
